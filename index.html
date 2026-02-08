@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sammy Juma | Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div id="particles"></div>
+    
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="nav-container">
+        <div class="nav-logo">
+            <span class="logo-text">&lt;SJ/&gt;</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">
+                    <span class="typing-text">Hello, World! I'm</span>
+                </p>
+                <h1 class="hero-name glitch" data-text="Sammy Juma">Sammy Juma</h1>
+                <div class="hero-title-wrapper">
+                    <span class="hero-title-prefix">I'm a </span>
+                    <div class="hero-title-slider">
+                        <span class="hero-title">Web Developer</span>
+                        <span class="hero-title">Android Developer</span>
+                        <span class="hero-title">Tech Enthusiast</span>
+                    </div>
+                </div>
+                <p class="hero-description">
+                    Crafting digital experiences with cutting-edge technology and innovative solutions
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Let's Connect</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="tech-sphere">
+                    <div class="sphere-ring ring-1"></div>
+                    <div class="sphere-ring ring-2"></div>
+                    <div class="sphere-ring ring-3"></div>
+                    <div class="sphere-core">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="orbit-icons">
+                        <div class="orbit-icon icon-1"><i class="fab fa-react"></i></div>
+                        <div class="orbit-icon icon-2"><i class="fab fa-python"></i></div>
+                        <div class="orbit-icon icon-3"><i class="fab fa-android"></i></div>
+                        <div class="orbit-icon icon-4"><i class="fab fa-js"></i></div>
+                        <div class="orbit-icon icon-5"><i class="fab fa-node-js"></i></div>
+                        <div class="orbit-icon icon-6"><i class="fas fa-database"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-header">
+            <span class="section-tag">&lt;about&gt;</span>
+            <h2 class="section-title">About <span class="highlight">Me</span></h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="about-content">
+            <div class="about-image">
+                <div class="image-frame">
+                    <div class="frame-corner top-left"></div>
+                    <div class="frame-corner top-right"></div>
+                    <div class="frame-corner bottom-left"></div>
+                    <div class="frame-corner bottom-right"></div>
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                    <div class="image-glitch-overlay"></div>
+                </div>
+                <div class="floating-badge badge-1">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <div class="floating-badge badge-2">
+                    <i class="fas fa-bolt"></i>
+                </div>
+            </div>
+            <div class="about-text">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                        <span class="terminal-title">sammy@portfolio:~</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="terminal-line">
+                            <span class="prompt">$</span> cat about.txt
+                        </p>
+                        <p class="terminal-output">
+                            I'm a passionate developer with expertise in both web and mobile development. 
+                            I love creating seamless digital experiences that combine functionality with aesthetic appeal.
+                        </p>
+                        <p class="terminal-line">
+                            <span class="prompt">$</span> echo $PASSION
+                        </p>
+                        <p class="terminal-output">
+                            Building innovative solutions that push the boundaries of technology
+                        </p>
+                        <p class="terminal-line">
+                            <span class="prompt">$</span> ./show_stats.sh
+                        </p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="3">0</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="3">0</span>
+                                <span class="stat-label">Years Exp</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="2">0</span>
+                                <span class="stat-label">Happy Clients</span>
+                            </div>
+                        </div>
+                        <p class="terminal-line cursor-blink">
+                            <span class="prompt">$</span> <span class="cursor">_</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <span class="section-tag closing">&lt;/about&gt;</span>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-header">
+            <span class="section-tag">&lt;skills&gt;</span>
+            <h2 class="section-title">Tech <span class="highlight">Arsenal</span></h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="skills-container">
+            <div class="skills-category">
+                <h3 class="category-title">
+                    <i class="fas fa-globe"></i>
+                    Web Development
+                </h3>
+                <div class="skills-grid">
+                    <div class="skill-card" data-skill="React">
+                        <div class="skill-icon">
+                            <i class="fab fa-react"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <span class="skill-name">React</span>
+                        <div class="skill-level">
+                            <div class="level-bar" style="--level: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="Node.js">
+                        <div class="skill-icon">
+                            <i class="fab fa-node-js"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <span class="skill-name">Node.js</span>
+                        <div class="skill-level">
+                            <div class="level-bar" style="--level: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="JavaScript">
+                        <div class="skill-icon">
+                            <i class="fab fa-js"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-level">
+                            <div class="level-bar" style="--level: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="HTML/CSS">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <span class="skill-name">HTML/CSS</span>
+                        <div class="skill-level">
+                            <div class="level-bar" style="--level: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-category">
+                <h3 class="category-title">
+                    <i class="fas fa-mobile-alt"></i>
+                    Mobile Development
+                </h3>
+                <div class="skills-grid">
+                    <div class="skill-card" data-skill="Kotlin">
+                        <div class="skill-icon">
+                            <i class="fab fa-android"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <span class="skill-name">Kotlin</span>
+                        <div class="skill-level">
+                            <div class="level-bar" style="--level: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="Android">
+                        <div class="skill-icon">
+                            <i class="fab fa-android"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <span class="skill-name">Android SDK</span>
+                        <div class="skill-level">
+                            <div class="level-bar" style="--level: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-category">
+                <h3 class="category-title">
+                    <i class="fas fa-server"></i>
+                    Backend & Database
+                </h3>
+                <div class="skills-grid">
+                    <div class="skill-card" data-skill="Python">
+                        <div class="skill-icon">
+                            <i class="fab fa-python"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <span class="skill-name">Python</span>
+                        <div class="skill-level">
+                            <div class="level-bar" style="--level: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="MySQL">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <span class="skill-name">MySQL</span>
+                        <div class="skill-level">
+                            <div class="level-bar" style="--level: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hexagon-grid">
+            <div class="hexagon hex-1"></div>
+            <div class="hexagon hex-2"></div>
+            <div class="hexagon hex-3"></div>
+            <div class="hexagon hex-4"></div>
+        </div>
+        <span class="section-tag closing">&lt;/skills&gt;</span>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-header">
+            <span class="section-tag">&lt;projects&gt;</span>
+            <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-placeholder">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-number">01</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">E-Commerce Platform</h3>
+                    <p class="project-description">Full-stack e-commerce solution with real-time inventory management</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-placeholder">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-number">02</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">Fitness Tracker App</h3>
+                    <p class="project-description">Android app for tracking workouts and nutrition with AI recommendations</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Kotlin</span>
+                        <span class="tech-tag">Android</span>
+                        <span class="tech-tag">Python</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="project-placeholder">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-number">03</div>
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">Analytics Dashboard</h3>
+                    <p class="project-description">Real-time data visualization dashboard with interactive charts</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="https://github.com/JESamm/" target="_blank" class="view-more-btn">
+            <span>View All Projects</span>
+            <i class="fab fa-github"></i>
+        </a>
+        <span class="section-tag closing">&lt;/projects&gt;</span>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-header">
+            <span class="section-tag">&lt;contact&gt;</span>
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3 class="contact-heading">Let's Build Something Amazing</h3>
+                <p class="contact-text">
+                    I'm always excited to work on innovative projects. 
+                    Whether you have a question or just want to say hi, feel free to reach out!
+                </p>
+                <div class="contact-methods">
+                    <a href="mailto:jumasamy001@gmail.com" class="contact-method">
+                        <div class="method-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="method-details">
+                            <span class="method-label">Email</span>
+                            <span class="method-value">jumasamy001@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/JESamm/" target="_blank" class="contact-method">
+                        <div class="method-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div class="method-details">
+                            <span class="method-label">GitHub</span>
+                            <span class="method-value">@JESamm</span>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/254719276597" target="_blank" class="contact-method">
+                        <div class="method-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="method-details">
+                            <span class="method-label">WhatsApp</span>
+                            <span class="method-value">+254 719 276 597</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form-container">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Your Name</label>
+                        <span class="input-highlight"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Your Email</label>
+                        <span class="input-highlight"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                        <span class="input-highlight"></span>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                        <div class="btn-glow"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+        <span class="section-tag closing">&lt;/contact&gt;</span>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">&lt;SJ/&gt;</div>
+            <p class="footer-text">Designed & Built by Sammy Juma</p>
+            <div class="social-links">
+                <a href="mailto:jumasamy001@gmail.com" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://github.com/JESamm/" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://wa.me/254719276597" target="_blank" class="social-link">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+            <p class="copyright">&copy; 2026 Sammy Juma. All rights reserved.</p>
+        </div>
+        <div class="footer-decoration">
+            <div class="deco-line"></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
