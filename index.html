@@ -1,471 +1,267 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sammy Juma | Developer Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Sammy Juma is an Information Technology student and software developer in Kenya, building web, backend and mobile applications. Explore selected projects, technical skills and contact details.">
+  <meta property="og:title" content="Sammy Juma | IT Student & Software Developer">
+  <meta property="og:description" content="Selected software projects, technical skills and contact information for Sammy Juma.">
+  <meta property="og:type" content="website">
+  <title>Sammy Juma | IT Student & Software Developer</title>
+  <link rel="canonical" href="https://jesamm.github.io/portfolio/">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio-overrides.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Particle Background -->
-    <div id="particles"></div>
-    
-    <!-- Cursor Glow Effect -->
-    <div class="cursor-glow"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="particles" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
 
-    <!-- Navigation -->
-    <nav class="nav-container">
-        <div class="nav-logo">
-            <span class="logo-text">&lt;SJ/&gt;</span>
-        </div>
-        <ul class="nav-links">
-            <li><a href="#home" class="nav-link active">Home</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#projects" class="nav-link">Projects</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-        <div class="nav-hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-    </nav>
+  <nav class="nav-container" aria-label="Main navigation">
+    <a class="nav-logo" href="#home" aria-label="Sammy Juma home"><span class="logo-text">&lt;SJ/&gt;</span></a>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
 
-    <!-- Hero Section -->
+  <main id="main">
     <section id="home" class="hero-section">
-        <div class="hero-content">
-            <div class="hero-text">
-                <p class="hero-greeting">
-                    <span class="typing-text">Hello, World! I'm</span>
-                </p>
-                <h1 class="hero-name glitch" data-text="Sammy Juma">Sammy Juma</h1>
-                <div class="hero-title-wrapper">
-                    <span class="hero-title-prefix">I'm a </span>
-                    <div class="hero-title-slider">
-                        <span class="hero-title">Web Developer</span>
-                        <span class="hero-title">Android Developer</span>
-                        <span class="hero-title">Tech Enthusiast</span>
-                    </div>
-                </div>
-                <p class="hero-description">
-                    Crafting digital experiences with cutting-edge technology and innovative solutions
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
-                        <span>View My Work</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                    <a href="#contact" class="btn btn-secondary">
-                        <span>Let's Connect</span>
-                        <i class="fas fa-paper-plane"></i>
-                    </a>
-                </div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting"><span class="typing-text">Hello, World! I'm</span></p>
+          <h1 class="hero-name glitch" data-text="Sammy Juma">Sammy Juma</h1>
+          <div class="hero-title-wrapper">
+            <span class="hero-title-prefix">IT student &amp;</span>
+            <div class="hero-title-slider">
+              <span class="hero-title">Software Developer</span>
+              <span class="hero-title">Backend Developer</span>
+              <span class="hero-title">Tech Enthusiast</span>
             </div>
-            <div class="hero-visual">
-                <div class="tech-sphere">
-                    <div class="sphere-ring ring-1"></div>
-                    <div class="sphere-ring ring-2"></div>
-                    <div class="sphere-ring ring-3"></div>
-                    <div class="sphere-core">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <div class="orbit-icons">
-                        <div class="orbit-icon icon-1"><i class="fab fa-react"></i></div>
-                        <div class="orbit-icon icon-2"><i class="fab fa-python"></i></div>
-                        <div class="orbit-icon icon-3"><i class="fab fa-android"></i></div>
-                        <div class="orbit-icon icon-4"><i class="fab fa-js"></i></div>
-                        <div class="orbit-icon icon-5"><i class="fab fa-node-js"></i></div>
-                        <div class="orbit-icon icon-6"><i class="fas fa-database"></i></div>
-                    </div>
-                </div>
-            </div>
+          </div>
+          <p class="hero-description">I build practical software, explore how systems work, and turn ideas into useful digital tools. Currently pursuing a BSc in Information Technology at Tom Mboya University.</p>
+          <div class="hero-meta">
+            <span><i class="fas fa-location-dot" aria-hidden="true"></i> Homa Bay, Kenya</span>
+            <span><i class="fas fa-graduation-cap" aria-hidden="true"></i> Third-year IT student</span>
+          </div>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary"><span>Explore My Projects</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="#contact" class="btn btn-secondary"><span>Contact Me</span><i class="fas fa-paper-plane" aria-hidden="true"></i></a>
+          </div>
         </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="tech-sphere">
+            <div class="sphere-ring ring-1"></div><div class="sphere-ring ring-2"></div><div class="sphere-ring ring-3"></div>
+            <div class="sphere-core"><i class="fas fa-code"></i></div>
+            <div class="orbit-icons">
+              <div class="orbit-icon icon-1"><i class="fab fa-python"></i></div>
+              <div class="orbit-icon icon-2"><i class="fab fa-js"></i></div>
+              <div class="orbit-icon icon-3"><i class="fab fa-node-js"></i></div>
+              <div class="orbit-icon icon-4"><i class="fas fa-database"></i></div>
+              <div class="orbit-icon icon-5"><i class="fab fa-android"></i></div>
+              <div class="orbit-icon icon-6"><i class="fab fa-git-alt"></i></div>
             </div>
-            <span>Scroll Down</span>
+          </div>
         </div>
+      </div>
+      <div class="scroll-indicator"><div class="mouse"><div class="wheel"></div></div><span>Scroll to explore</span></div>
     </section>
 
-    <!-- About Section -->
     <section id="about" class="about-section">
-        <div class="section-header">
-            <span class="section-tag">&lt;about&gt;</span>
-            <h2 class="section-title">About <span class="highlight">Me</span></h2>
-            <div class="title-underline"></div>
+      <div class="section-header">
+        <span class="section-tag">&lt;about&gt;</span>
+        <h2 class="section-title">A Little <span class="highlight">About Me</span></h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="about-content">
+        <div class="about-image">
+          <div class="image-frame">
+            <div class="frame-corner top-left"></div><div class="frame-corner top-right"></div>
+            <div class="frame-corner bottom-left"></div><div class="frame-corner bottom-right"></div>
+            <img src="profile.jpg" alt="Portrait of Sammy Juma" class="profile-image" loading="lazy">
+            <div class="image-glitch-overlay"></div>
+          </div>
+          <div class="floating-badge badge-1"><i class="fas fa-code"></i></div>
+          <div class="floating-badge badge-2"><i class="fas fa-lightbulb"></i></div>
         </div>
-        <div class="about-content">
-            <div class="about-image">
-                <div class="image-frame">
-                    <div class="frame-corner top-left"></div>
-                    <div class="frame-corner top-right"></div>
-                    <div class="frame-corner bottom-left"></div>
-                    <div class="frame-corner bottom-right"></div>
-                    <img src="profile.jpg" alt="Sammy Juma" class="profile-image">
-                    <div class="image-glitch-overlay"></div>
-                </div>
-                <div class="floating-badge badge-1">
-                    <i class="fas fa-rocket"></i>
-                </div>
-                <div class="floating-badge badge-2">
-                    <i class="fas fa-bolt"></i>
-                </div>
+        <div class="about-text">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <span class="terminal-dot red"></span><span class="terminal-dot yellow"></span><span class="terminal-dot green"></span>
+              <span class="terminal-title">sammy@portfolio:~</span>
             </div>
-            <div class="about-text">
-                <div class="terminal-window">
-                    <div class="terminal-header">
-                        <span class="terminal-dot red"></span>
-                        <span class="terminal-dot yellow"></span>
-                        <span class="terminal-dot green"></span>
-                        <span class="terminal-title">sammy@portfolio:~</span>
-                    </div>
-                    <div class="terminal-body">
-                        <p class="terminal-line">
-                            <span class="prompt">$</span> cat about.txt
-                        </p>
-                        <p class="terminal-output">
-                            I'm a passionate developer with expertise in both web and mobile development. 
-                            I love creating seamless digital experiences that combine functionality with aesthetic appeal.
-                        </p>
-                        <p class="terminal-line">
-                            <span class="prompt">$</span> echo $PASSION
-                        </p>
-                        <p class="terminal-output">
-                            Building innovative solutions that push the boundaries of technology
-                        </p>
-                        <p class="terminal-line">
-                            <span class="prompt">$</span> ./show_stats.sh
-                        </p>
-                        <div class="stats-grid">
-                            <div class="stat-item">
-                                <span class="stat-number" data-count="3">0</span>
-                                <span class="stat-label">Projects</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-number" data-count="3">0</span>
-                                <span class="stat-label">Years Exp</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-number" data-count="2">0</span>
-                                <span class="stat-label">Happy Clients</span>
-                            </div>
-                        </div>
-                        <p class="terminal-line cursor-blink">
-                            <span class="prompt">$</span> <span class="cursor">_</span>
-                        </p>
-                    </div>
-                </div>
+            <div class="terminal-body">
+              <p class="terminal-line"><span class="prompt">$</span> whoami</p>
+              <p class="terminal-output">An Information Technology student and hands-on software developer based in Homa Bay, Kenya.</p>
+              <p class="terminal-line"><span class="prompt">$</span> cat interests.txt</p>
+              <p class="terminal-output">Software engineering, Python, backend systems, databases, networking and cybersecurity.</p>
+              <p class="terminal-line"><span class="prompt">$</span> cat approach.txt</p>
+              <p class="terminal-output">I learn by building: experimenting with ideas, solving practical problems, debugging and improving projects through iteration.</p>
+              <p class="terminal-line cursor-blink"><span class="prompt">$</span> <span class="cursor">_</span></p>
             </div>
+          </div>
+          <div class="about-facts">
+            <div><strong>Current focus</strong><span>Software development &amp; IT</span></div>
+            <div><strong>Languages</strong><span>English &amp; Swahili</span></div>
+            <div><strong>Work interests</strong><span>Freelance &amp; remote projects</span></div>
+          </div>
         </div>
-        <span class="section-tag closing">&lt;/about&gt;</span>
+      </div>
+      <span class="section-tag closing">&lt;/about&gt;</span>
     </section>
 
-    <!-- Skills Section -->
     <section id="skills" class="skills-section">
-        <div class="section-header">
-            <span class="section-tag">&lt;skills&gt;</span>
-            <h2 class="section-title">Tech <span class="highlight">Arsenal</span></h2>
-            <div class="title-underline"></div>
+      <div class="section-header">
+        <span class="section-tag">&lt;skills&gt;</span>
+        <h2 class="section-title">Technical <span class="highlight">Toolkit</span></h2>
+        <p class="section-intro">Technologies and areas I've worked with through coursework and independent projects. This is a practical skills snapshot, not a percentage-based ranking.</p>
+        <div class="title-underline"></div>
+      </div>
+      <div class="skills-container">
+        <div class="skills-category">
+          <h3 class="category-title"><i class="fas fa-code"></i> Programming &amp; Web</h3>
+          <div class="skills-grid">
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-python"></i></div><span class="skill-name">Python</span><span class="skill-note">Programming &amp; scripting</span></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-js"></i></div><span class="skill-name">JavaScript</span><span class="skill-note">Web development</span></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-html5"></i></div><span class="skill-name">HTML &amp; CSS</span><span class="skill-note">Responsive interfaces</span></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-java"></i></div><span class="skill-name">Java</span><span class="skill-note">Application development</span></div>
+          </div>
         </div>
-        <div class="skills-container">
-            <div class="skills-category">
-                <h3 class="category-title">
-                    <i class="fas fa-globe"></i>
-                    Web Development
-                </h3>
-                <div class="skills-grid">
-                    <div class="skill-card" data-skill="React">
-                        <div class="skill-icon">
-                            <i class="fab fa-react"></i>
-                            <div class="icon-glow"></div>
-                        </div>
-                        <span class="skill-name">React</span>
-                        <div class="skill-level">
-                            <div class="level-bar" style="--level: 90%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card" data-skill="Node.js">
-                        <div class="skill-icon">
-                            <i class="fab fa-node-js"></i>
-                            <div class="icon-glow"></div>
-                        </div>
-                        <span class="skill-name">Node.js</span>
-                        <div class="skill-level">
-                            <div class="level-bar" style="--level: 85%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card" data-skill="JavaScript">
-                        <div class="skill-icon">
-                            <i class="fab fa-js"></i>
-                            <div class="icon-glow"></div>
-                        </div>
-                        <span class="skill-name">JavaScript</span>
-                        <div class="skill-level">
-                            <div class="level-bar" style="--level: 95%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card" data-skill="HTML/CSS">
-                        <div class="skill-icon">
-                            <i class="fab fa-html5"></i>
-                            <div class="icon-glow"></div>
-                        </div>
-                        <span class="skill-name">HTML/CSS</span>
-                        <div class="skill-level">
-                            <div class="level-bar" style="--level: 95%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="skills-category">
-                <h3 class="category-title">
-                    <i class="fas fa-mobile-alt"></i>
-                    Mobile Development
-                </h3>
-                <div class="skills-grid">
-                    <div class="skill-card" data-skill="Kotlin">
-                        <div class="skill-icon">
-                            <i class="fab fa-android"></i>
-                            <div class="icon-glow"></div>
-                        </div>
-                        <span class="skill-name">Kotlin</span>
-                        <div class="skill-level">
-                            <div class="level-bar" style="--level: 90%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card" data-skill="Android">
-                        <div class="skill-icon">
-                            <i class="fab fa-android"></i>
-                            <div class="icon-glow"></div>
-                        </div>
-                        <span class="skill-name">Android SDK</span>
-                        <div class="skill-level">
-                            <div class="level-bar" style="--level: 88%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="skills-category">
-                <h3 class="category-title">
-                    <i class="fas fa-server"></i>
-                    Backend & Database
-                </h3>
-                <div class="skills-grid">
-                    <div class="skill-card" data-skill="Python">
-                        <div class="skill-icon">
-                            <i class="fab fa-python"></i>
-                            <div class="icon-glow"></div>
-                        </div>
-                        <span class="skill-name">Python</span>
-                        <div class="skill-level">
-                            <div class="level-bar" style="--level: 85%"></div>
-                        </div>
-                    </div>
-                    <div class="skill-card" data-skill="MySQL">
-                        <div class="skill-icon">
-                            <i class="fas fa-database"></i>
-                            <div class="icon-glow"></div>
-                        </div>
-                        <span class="skill-name">MySQL</span>
-                        <div class="skill-level">
-                            <div class="level-bar" style="--level: 80%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="skills-category">
+          <h3 class="category-title"><i class="fas fa-server"></i> Backend &amp; Data</h3>
+          <div class="skills-grid">
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-node-js"></i></div><span class="skill-name">Node.js &amp; Express</span><span class="skill-note">API development</span></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-database"></i></div><span class="skill-name">SQL &amp; Databases</span><span class="skill-note">Relational data</span></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-leaf"></i></div><span class="skill-name">MongoDB</span><span class="skill-note">Document databases</span></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-git-alt"></i></div><span class="skill-name">Git &amp; GitHub</span><span class="skill-note">Version control</span></div>
+          </div>
         </div>
-        <div class="hexagon-grid">
-            <div class="hexagon hex-1"></div>
-            <div class="hexagon hex-2"></div>
-            <div class="hexagon hex-3"></div>
-            <div class="hexagon hex-4"></div>
+        <div class="skills-category">
+          <h3 class="category-title"><i class="fas fa-shield-halved"></i> IT Foundations</h3>
+          <div class="skills-grid">
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-network-wired"></i></div><span class="skill-name">Networking</span><span class="skill-note">Cisco networking fundamentals</span></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-user-shield"></i></div><span class="skill-name">Cybersecurity</span><span class="skill-note">Security fundamentals</span></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fab fa-android"></i></div><span class="skill-name">Android</span><span class="skill-note">Mobile app development</span></div>
+            <div class="skill-card"><div class="skill-icon"><i class="fas fa-bug"></i></div><span class="skill-name">Debugging</span><span class="skill-note">Testing &amp; troubleshooting</span></div>
+          </div>
         </div>
-        <span class="section-tag closing">&lt;/skills&gt;</span>
+      </div>
+      <span class="section-tag closing">&lt;/skills&gt;</span>
     </section>
 
-    <!-- Projects Section -->
     <section id="projects" class="projects-section">
-        <div class="section-header">
-            <span class="section-tag">&lt;projects&gt;</span>
-            <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
-            <div class="title-underline"></div>
-        </div>
-        <div class="projects-grid">
-            <div class="project-card">
-                <div class="project-image">
-                    <div class="project-placeholder">
-                        <i class="fas fa-shopping-cart"></i>
-                    </div>
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
-                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-number">01</div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">E-Commerce Platform</h3>
-                    <p class="project-description">Full-stack e-commerce solution with real-time inventory management</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">Node.js</span>
-                        <span class="tech-tag">MySQL</span>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-image">
-                    <div class="project-placeholder">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
-                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-number">02</div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">Fitness Tracker App</h3>
-                    <p class="project-description">Android app for tracking workouts and nutrition with AI recommendations</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Kotlin</span>
-                        <span class="tech-tag">Android</span>
-                        <span class="tech-tag">Python</span>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-image">
-                    <div class="project-placeholder">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <div class="project-overlay">
-                        <div class="project-links">
-                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
-                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
-                    <div class="project-number">03</div>
-                </div>
-                <div class="project-info">
-                    <h3 class="project-title">Analytics Dashboard</h3>
-                    <p class="project-description">Real-time data visualization dashboard with interactive charts</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">Node.js</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <a href="https://github.com/JESamm/" target="_blank" class="view-more-btn">
-            <span>View All Projects</span>
-            <i class="fab fa-github"></i>
-        </a>
-        <span class="section-tag closing">&lt;/projects&gt;</span>
+      <div class="section-header">
+        <span class="section-tag">&lt;projects&gt;</span>
+        <h2 class="section-title">Selected <span class="highlight">Projects</span></h2>
+        <p class="section-intro">A selection of software I've been building. Project status and implementation details are documented in each repository.</p>
+        <div class="title-underline"></div>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-image project-image-boda"><div class="project-placeholder"><i class="fas fa-motorcycle"></i></div><span class="project-number">01</span></div>
+          <div class="project-info">
+            <div class="project-kicker">Transport operations platform</div>
+            <h3 class="project-title">Boda-Tracker</h3>
+            <p class="project-description">A multi-tenant platform concept for boda boda riders, matatu operators and SACCOs. The repository documents an API, administration portal, PostgreSQL data model and an Android-first rider app scaffold.</p>
+            <div class="project-tech"><span class="tech-tag">TypeScript</span><span class="tech-tag">Next.js</span><span class="tech-tag">Express</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">React Native</span></div>
+            <div class="project-actions"><a href="https://github.com/JESamm/boda-tracker" target="_blank" rel="noopener noreferrer" class="project-action"><i class="fab fa-github"></i> Repository</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-image project-image-gig"><div class="project-placeholder"><i class="fas fa-briefcase"></i></div><span class="project-number">02</span></div>
+          <div class="project-info">
+            <div class="project-kicker">Student opportunity platform</div>
+            <h3 class="project-title">GigConnect</h3>
+            <p class="project-description">A full-stack student gig marketplace where employers can post opportunities and students can apply. The project includes authentication, role-based access, gig management and application workflows.</p>
+            <div class="project-tech"><span class="tech-tag">Node.js</span><span class="tech-tag">Express</span><span class="tech-tag">JavaScript</span><span class="tech-tag">SQLite</span><span class="tech-tag">JWT</span></div>
+            <div class="project-actions"><a href="https://github.com/JESamm/gigs" target="_blank" rel="noopener noreferrer" class="project-action"><i class="fab fa-github"></i> Repository</a><a href="https://gigconnect-d2wx.onrender.com" target="_blank" rel="noopener noreferrer" class="project-action"><i class="fas fa-arrow-up-right-from-square"></i> Live demo</a></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-image project-image-times"><div class="project-placeholder"><i class="fas fa-graduation-cap"></i></div><span class="project-number">03</span></div>
+          <div class="project-info">
+            <div class="project-kicker">Campus community platform</div>
+            <h3 class="project-title">TMU-TIMES</h3>
+            <p class="project-description">A university-focused social and information platform concept for campus announcements, student discussions and elections. The public repositories contain the web client and a separate backend project.</p>
+            <div class="project-tech"><span class="tech-tag">React</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Node.js</span><span class="tech-tag">MongoDB</span></div>
+            <div class="project-actions"><a href="https://github.com/JESamm/tmu-times" target="_blank" rel="noopener noreferrer" class="project-action"><i class="fab fa-github"></i> Web client</a><a href="https://github.com/JESamm/Times-backend" target="_blank" rel="noopener noreferrer" class="project-action"><i class="fas fa-server"></i> Backend</a></div>
+          </div>
+        </article>
+      </div>
+      <a href="https://github.com/JESamm?tab=repositories" target="_blank" rel="noopener noreferrer" class="view-more-btn"><span>Explore all GitHub repositories</span><i class="fab fa-github"></i></a>
+      <span class="section-tag closing">&lt;/projects&gt;</span>
     </section>
 
-    <!-- Contact Section -->
+    <section id="education" class="education-section">
+      <div class="section-header">
+        <span class="section-tag">&lt;education&gt;</span>
+        <h2 class="section-title">Education &amp; <span class="highlight">Certifications</span></h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="education-grid">
+        <article class="education-card">
+          <div class="education-icon"><i class="fas fa-university"></i></div>
+          <div><span class="education-label">Current studies</span><h3>Bachelor of Science in Information Technology</h3><p>Tom Mboya University, Kenya</p><p class="education-muted">Third year</p></div>
+        </article>
+        <article class="education-card">
+          <div class="education-icon"><i class="fas fa-certificate"></i></div>
+          <div><span class="education-label">Professional learning</span><h3>Technical Certificates</h3><ul><li>Cisco Networking Certificate</li><li>Cybersecurity Certificate</li><li>Cisco Python Programming Certificate</li></ul><p class="education-muted">Certificate titles and issuing details can be provided on request.</p></div>
+        </article>
+      </div>
+      <span class="section-tag closing">&lt;/education&gt;</span>
+    </section>
+
     <section id="contact" class="contact-section">
-        <div class="section-header">
-            <span class="section-tag">&lt;contact&gt;</span>
-            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
-            <div class="title-underline"></div>
+      <div class="section-header">
+        <span class="section-tag">&lt;contact&gt;</span>
+        <h2 class="section-title">Let's <span class="highlight">Connect</span></h2>
+        <p class="section-intro">Open to suitable freelance projects, remote opportunities, collaboration and conversations about technology.</p>
+        <div class="title-underline"></div>
+      </div>
+      <div class="contact-container contact-container-single">
+        <div class="contact-info">
+          <h3 class="contact-heading">Have a project or opportunity?</h3>
+          <p class="contact-text">The best way to reach me is by email. You can also explore my work on GitHub or send me a message on WhatsApp.</p>
+          <div class="contact-methods">
+            <a href="mailto:jumasamy001@gmail.com" class="contact-method"><div class="method-icon"><i class="fas fa-envelope"></i></div><div class="method-details"><span class="method-label">Email</span><span class="method-value">jumasamy001@gmail.com</span></div></a>
+            <a href="https://github.com/JESamm" target="_blank" rel="noopener noreferrer" class="contact-method"><div class="method-icon"><i class="fab fa-github"></i></div><div class="method-details"><span class="method-label">GitHub</span><span class="method-value">github.com/JESamm</span></div></a>
+            <a href="https://wa.me/254719276597" target="_blank" rel="noopener noreferrer" class="contact-method"><div class="method-icon"><i class="fab fa-whatsapp"></i></div><div class="method-details"><span class="method-label">WhatsApp</span><span class="method-value">+254 719 276 597</span></div></a>
+          </div>
         </div>
-        <div class="contact-container">
-            <div class="contact-info">
-                <h3 class="contact-heading">Let's Build Something Amazing</h3>
-                <p class="contact-text">
-                    I'm always excited to work on innovative projects. 
-                    Whether you have a question or just want to say hi, feel free to reach out!
-                </p>
-                <div class="contact-methods">
-                    <a href="mailto:jumasamy001@gmail.com" class="contact-method">
-                        <div class="method-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="method-details">
-                            <span class="method-label">Email</span>
-                            <span class="method-value">jumasamy001@gmail.com</span>
-                        </div>
-                    </a>
-                    <a href="https://github.com/JESamm/" target="_blank" class="contact-method">
-                        <div class="method-icon">
-                            <i class="fab fa-github"></i>
-                        </div>
-                        <div class="method-details">
-                            <span class="method-label">GitHub</span>
-                            <span class="method-value">@JESamm</span>
-                        </div>
-                    </a>
-                    <a href="https://wa.me/254719276597" target="_blank" class="contact-method">
-                        <div class="method-icon">
-                            <i class="fab fa-whatsapp"></i>
-                        </div>
-                        <div class="method-details">
-                            <span class="method-label">WhatsApp</span>
-                            <span class="method-value">+254 719 276 597</span>
-                        </div>
-                    </a>
-                </div>
-            </div>
-            <div class="contact-form-container">
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <input type="text" id="name" required>
-                        <label for="name">Your Name</label>
-                        <span class="input-highlight"></span>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" required>
-                        <label for="email">Your Email</label>
-                        <span class="input-highlight"></span>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" rows="5" required></textarea>
-                        <label for="message">Your Message</label>
-                        <span class="input-highlight"></span>
-                    </div>
-                    <button type="submit" class="submit-btn">
-                        <span>Send Message</span>
-                        <i class="fas fa-paper-plane"></i>
-                        <div class="btn-glow"></div>
-                    </button>
-                </form>
-            </div>
+        <div class="contact-cta">
+          <div class="contact-cta-icon"><i class="fas fa-paper-plane"></i></div>
+          <h3>Start a conversation</h3>
+          <p>Send a short email describing what you'd like to discuss. I'll get back to you as soon as I can.</p>
+          <a class="btn btn-primary" href="mailto:jumasamy001@gmail.com?subject=Hello%20Sammy"><span>Email Sammy</span><i class="fas fa-arrow-right"></i></a>
         </div>
-        <span class="section-tag closing">&lt;/contact&gt;</span>
+      </div>
+      <span class="section-tag closing">&lt;/contact&gt;</span>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-logo">&lt;SJ/&gt;</div>
-            <p class="footer-text">Designed & Built by Sammy Juma</p>
-            <div class="social-links">
-                <a href="mailto:jumasamy001@gmail.com" class="social-link">
-                    <i class="fas fa-envelope"></i>
-                </a>
-                <a href="https://github.com/JESamm/" target="_blank" class="social-link">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://wa.me/254719276597" target="_blank" class="social-link">
-                    <i class="fab fa-whatsapp"></i>
-                </a>
-            </div>
-            <p class="copyright">&copy; 2026 Sammy Juma. All rights reserved.</p>
-        </div>
-        <div class="footer-decoration">
-            <div class="deco-line"></div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">&lt;SJ/&gt;</div>
+      <p class="footer-text">Designed &amp; built by Sammy Juma</p>
+      <div class="social-links">
+        <a href="mailto:jumasamy001@gmail.com" class="social-link" aria-label="Email Sammy"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/JESamm" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub profile"><i class="fab fa-github"></i></a>
+        <a href="https://wa.me/254719276597" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+      <p class="copyright">&copy; <span id="currentYear">2026</span> Sammy Juma. All rights reserved.</p>
+    </div>
+    <div class="footer-decoration"><div class="deco-line"></div></div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
