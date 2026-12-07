@@ -108,16 +108,21 @@ const Navigation = {
     },
     
     setupMobileMenu() {
+        if (!this.hamburger || !this.navLinks) return;
+
         this.hamburger.addEventListener('click', () => {
-            this.hamburger.classList.toggle('active');
-            this.navLinks.classList.toggle('active');
+            const isOpen = this.hamburger.classList.toggle('active');
+            this.navLinks.classList.toggle('active', isOpen);
+            this.hamburger.setAttribute('aria-expanded', String(isOpen));
+            this.hamburger.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
         });
-        
-        // Close menu on link click
+
         this.links.forEach(link => {
             link.addEventListener('click', () => {
                 this.hamburger.classList.remove('active');
                 this.navLinks.classList.remove('active');
+                this.hamburger.setAttribute('aria-expanded', 'false');
+                this.hamburger.setAttribute('aria-label', 'Open navigation menu');
             });
         });
     },
@@ -293,53 +298,45 @@ const CounterAnimation = {
 // =============================================
 const FormHandler = {
     form: null,
-    
+
     init() {
         this.form = document.getElementById('contactForm');
         if (this.form) {
             this.form.addEventListener('submit', (e) => this.handleSubmit(e));
         }
-        
-        // Add floating label functionality
+
         const inputs = document.querySelectorAll('.form-group input, .form-group textarea');
         inputs.forEach(input => {
-            input.addEventListener('blur', () => {
-                if (input.value) {
-                    input.classList.add('has-value');
-                } else {
-                    input.classList.remove('has-value');
-                }
-            });
+            const updateValueState = () => input.classList.toggle('has-value', Boolean(input.value));
+            input.addEventListener('input', updateValueState);
+            updateValueState();
         });
+
+        const year = document.getElementById('currentYear');
+        if (year) year.textContent = new Date().getFullYear();
     },
-    
+
     handleSubmit(e) {
         e.preventDefault();
-        
-        const submitBtn = this.form.querySelector('.submit-btn');
-        const originalText = submitBtn.innerHTML;
-        
-        // Loading state
-        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
-        submitBtn.disabled = true;
-        
-        // Simulate form submission
-        setTimeout(() => {
-            submitBtn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
-            submitBtn.style.background = 'linear-gradient(135deg, #27ca40 0%, #20a035 100%)';
-            
-            // Reset form
-            setTimeout(() => {
-                this.form.reset();
-                submitBtn.innerHTML = originalText;
-                submitBtn.style.background = '';
-                submitBtn.disabled = false;
-            }, 3000);
-        }, 2000);
+
+        const name = document.getElementById('name')?.value.trim() || '';
+        const email = document.getElementById('email')?.value.trim() || '';
+        const message = document.getElementById('message')?.value.trim() || '';
+
+        if (!name || !email || !message) return;
+
+        // This static site has no mail server. Open the visitor's email app
+        // with a pre-filled message instead of simulating a successful send.
+        const subject = encodeURIComponent('Portfolio enquiry from ' + name);
+        const body = encodeURIComponent(
+            'Name: ' + name + '\\n' +
+            'Email: ' + email + '\\n\\n' +
+            message
+        );
+        window.location.href = 'mailto:jumasamy001@gmail.com?subject=' + subject + '&body=' + body;
     }
 };
 
-// =============================================
 // SMOOTH SCROLL
 // =============================================
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
